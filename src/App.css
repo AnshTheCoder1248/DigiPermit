@@ -1,0 +1,86 @@
+#root {
+  max-width: 1280px;
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  background-color: white;
+  color: black;
+  font-family: Arial;
+}
+
+h1 {
+  color: black;
+  font-size: 48px;
+  margin: 20px;
+  padding-top: 10%;
+}
+
+button.docs-btn {
+  margin-left: 20px;
+}
+.Docs {
+  text-decoration: none;
+  color: white;
+}
+button.docs-btn:hover {
+  background-color: black;
+}
+
+.Login {
+  display: flex;
+  margin-top: auto;
+  margin-left: 42%;
+  padding-top: 10%;
+}
+
+.App-header {
+  margin-left: 110%;
+}
+
+.Signup {
+  display: flex;
+  margin-top: auto;
+  margin-left: 42%;
+  padding-top: 10%;
+}
+
+.signup-link {
+  text-decoration: none;
+  color: white;
+}
+
+button.Signup-btn {
+  margin-left: 20px;
+}
+
+button.Signup-btn:hover {
+  background-color: black;
+}
+.login-link {
+  text-decoration: none;
+  color: white;
+}
+button.Login-btn {
+  margin-left: 80%;
+}
+
+button.Login-btn:hover {
+  background-color: black;
+}
+
+.image-preview {
+  max-width: 50%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.section2 {
+  color: black;
+  text-align: center;
+}
+.Home-section {
+  align-items: center;
+  background-color: white;
+}

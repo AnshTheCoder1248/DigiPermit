@@ -1,0 +1,58 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.pennsylvania.driversPermit",
+  "serialNumber": "24347-9862-05716-3-004",
+  "description": "Pennsylvania Junior Learners Permit",
+  "generic": {
+    "primaryFields": [
+      {
+        "key": "name",
+        "value": "ANSH SHAH"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "address",
+        "value": "2405 SUNFISH CIR\nQUAKERTOWN PA 18951"
+      },
+      {
+        "key": "driverNumber",
+        "value": "35 286 557"
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "birthDate",
+        "value": "12 04 08"
+      },
+      {
+        "key": "sex",
+        "value": "M"
+      },
+      {
+        "key": "height",
+        "value": "5 04"
+      },
+      {
+        "key": "eyes",
+        "value": "BRO"
+      },
+      {
+        "key": "testEligibilityDate",
+        "value": "06/12/2025"
+      },
+      {
+        "key": "issueDate",
+        "value": "121224"
+      },
+      {
+        "key": "expirationDate",
+        "value": "12 12 25"
+      },
+      {
+        "key": "age21Date",
+        "value": "AGE 21 ON DEC 04 2029"
+      }
+    ]
+  }
+}
